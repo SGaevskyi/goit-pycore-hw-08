@@ -1,4 +1,3 @@
-from models import AddressBook
 from commands import *
 from utils import parse_input
 import pickle
